@@ -1,0 +1,36 @@
+# 本地学习笔记和需求草稿
+/Datawhale-后端代码精读*.md
+/Datawhale-后端代码精读*.html
+/Datawhale-助教招募系统开发文档.md
+/Datawhale-助教招募系统开发文档.pdf
+
+# 环境变量、私钥和本地数据库
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite*
+*.db
+*.db-*
+*.ready
+
+# 依赖、构建产物及测试缓存
+node_modules/
+dist/
+coverage/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.tsbuildinfo
+
+# 本机编辑器和系统文件
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db

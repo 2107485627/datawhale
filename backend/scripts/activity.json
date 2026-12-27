@@ -1,0 +1,14 @@
+{
+  "eventId": "demo-5-create",
+  "activity": {
+    "id": 5,
+    "version": 1,
+    "title": "Python 入门",
+    "applyDeadline": "2030-01-20T23:59:59+08:00",
+    "startAt": "2030-02-01T09:00:00+08:00",
+    "endAt": "2030-03-01T18:00:00+08:00",
+    "roles": [
+      {"id": 501, "type": "professional", "capacity": 2}
+    ]
+  }
+}
