@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="calendar" viewBox="0 0 24 24">
+    <g fill="none" stroke="#73819a" stroke-width="1.8" stroke-linecap="round">
+      <rect x="3" y="5" width="18" height="16" rx="3"/>
+      <path d="M7 3V7M17 3V7M3 10H21M7 14H8M12 14H13M7 17H8"/>
+    </g>
+  </symbol>
+  <symbol id="clock" viewBox="0 0 24 24">
+    <g stroke="#73819a" fill="none" stroke-width="1.8" stroke-linecap="round">
+      <circle cx="12" cy="12" r="9.5"/>
+      <path d="M12 6V12L16 14"/>
+    </g>
+  </symbol>
+  <symbol id="arrow" viewBox="0 0 24 24">
+    <path d="M3 12H21M14 5L21 12L14 19" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="cap" viewBox="0 0 24 24">
+    <g stroke="#356ff1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#e3ecff">
+      <path d="M5 11V17Q12 22 19 17V11M22 10V16"/>
+      <path d="M1 9L12 4L23 9L12 14Z"/>
+    </g>
+  </symbol>
+  <symbol id="speaker" viewBox="0 0 24 24">
+    <path d="M7 14L9 21H6L4 14M3 7H9L19 3V19L9 15H3Z M9 7V15M22 10V12" stroke="#8360de" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#ede5ff"/>
+  </symbol>
+</svg>

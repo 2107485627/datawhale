@@ -1,0 +1,173 @@
+.banner {
+  padding-left: 5%;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 20px;
+  background: url('/banner.svg') right bottom / auto 100% no-repeat,
+              linear-gradient(110deg, #e3efff, #cce6ff);
+}
+
+.banner h1 {
+  font-size: 40px;
+  letter-spacing: 1px;
+  color: #112f62;
+}
+
+.banner span {
+  margin-left: 12px;
+  color: #2164ed;
+}
+
+.banner p {
+  margin-top: 10px;
+  color: #49668f;
+  font-size: 17px;
+}
+
+.banner br {
+  display: none;
+}
+
+.cards, .roles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.cards {
+  gap: 24px;
+}
+
+.open {
+  color: #07865a;
+  background: #e6f8f0;
+}
+
+.open::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #13b57d;
+}
+
+.roles {
+  margin: 24px 0;
+  padding: 18px 0;
+  background: #f6f8fc;
+  border-radius: 12px;
+}
+
+.roles div + div {
+  border-left: 1px solid #dee5f0;
+}
+
+.roles p {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.roles svg {
+  width: 21px;
+  height: 21px;
+}
+
+.roles .places {
+  margin-top: 5px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #64748c;
+}
+
+.places strong {
+  font-size: 24px;
+  line-height: 1.3;
+  color: #2463e9;
+}
+
+.places .full {
+  color: #758198;
+}
+
+@media (max-width: 1080px) {
+  .banner {
+    min-height: 19vw;
+  }
+
+  .banner h1 {
+    font-size: 32px;
+  }
+
+  .banner p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 960px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .banner {
+    min-height: 140px;
+    padding-bottom: 12px;
+    background: linear-gradient(90deg, #e3efff 52%, transparent 58%),
+                url('/banner.svg') right -30px bottom / min(80%, 400px) auto no-repeat, #cce6ff;
+    border-radius: 14px;
+  }
+
+  .banner h1 {
+    font-size: 23px;
+    letter-spacing: 0;
+  }
+
+  .banner span {
+    margin-left: 4px;
+  }
+
+  .banner p {
+    margin-top: 6px;
+    font-size: 13px;
+  }
+
+  .banner br {
+    display: block;
+  }
+
+  .cards {
+    gap: 16px;
+  }
+
+  .roles {
+    margin: 18px 0;
+    padding: 14px 0;
+  }
+
+  .roles p {
+    font-size: 14px;
+  }
+
+  .roles strong {
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 365px) {
+  .banner h1 {
+    font-size: 20px;
+  }
+}
+
+.roles div:only-child {
+  grid-column: 1 / -1;
+}
+
+.actions button {
+  margin-left: auto;
+}

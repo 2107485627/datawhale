@@ -1,0 +1,157 @@
+.login {
+  display: grid;
+  place-items: center;
+  min-height: calc(100svh - 73px);
+  padding: 44px 0 92px;
+}
+
+.panel {
+  width: min(960px, 92%);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: white;
+  border-radius: 22px;
+  box-shadow: 0 12px 44px #1835620f;
+  overflow: hidden;
+}
+
+.intro {
+  padding: 84px 0 0;
+  text-align: center;
+  background: url('/banner.svg') 54% bottom / 142% auto no-repeat,
+              linear-gradient(#eaf3ff, #cce6ff);
+}
+
+h1 {
+  font-size: 34px;
+  color: #112f62;
+}
+
+h1 span {
+  margin-left: 10px;
+  color: #2164ed;
+}
+
+.intro p {
+  margin-top: 12px;
+  color: #49668f;
+  font-size: 16px;
+}
+
+form {
+  display: block;
+  padding: 58px 13%;
+}
+
+h2 {
+  font-size: 28px;
+  margin: 0 0 6px;
+}
+
+form p {
+  font-size: 14px;
+  color: #68778f;
+}
+
+label {
+  display: block;
+  margin: 24px 0 8px;
+  font-weight: 600;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  padding-left: 14px;
+  border: 1px solid #d5deeb;
+  border-radius: 10px;
+}
+
+.field:focus-within {
+  border-color: #3576ff;
+  box-shadow: 0 0 0 3px #edf3ff;
+}
+
+.field img, .eye svg {
+  width: 20px;
+  height: 20px;
+}
+
+.field input {
+  min-width: 0;
+  flex: 1;
+  height: 46px;
+  padding: 0 10px;
+  margin: 0;
+  border: 0;
+  outline: none;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+input::placeholder {
+  color: #8794ab;
+  font-size: 14px;
+}
+
+.eye {
+  width: 44px;
+  height: 44px;
+  color: #7788a2;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+
+.eye:hover {
+  color: #2463e9;
+}
+
+.error {
+  min-height: 36px;
+  padding-top: 6px;
+  color: #c63844;
+}
+
+.primary {
+  width: 100%;
+  height: 46px;
+  font-size: 16px;
+}
+
+@media (max-width: 760px) {
+  .login {
+    min-height: calc(100svh - 61px);
+    padding: 24px 0;
+  }
+
+  .panel {
+    max-width: 430px;
+    grid-template-columns: 1fr;
+    border-radius: 18px;
+  }
+
+  .intro {
+    padding-top: 18px;
+    padding-bottom: 36%;
+    min-height: 186px;
+    background-size: max(100%, 356px) auto, cover;
+  }
+
+  h1, h2 {
+    font-size: 23px;
+  }
+
+  .intro p {
+    display: none;
+  }
+
+  form {
+    padding: 24px 7% 28px;
+  }
+
+  label {
+    margin-top: 16px;
+  }
+}
