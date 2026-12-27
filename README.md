@@ -4,7 +4,7 @@ Vue 3 + Pinia 负责页面，FastAPI 负责登录、报名、审核、助教权�
 
 ## 验收演示
 
-[演示视频（MP4，2 分 44 秒）](docs/demo/Datawhale-demo.mp4) · [完整截图（ZIP，31 张）](docs/demo/Datawhale-screenshots.zip)
+[演示视频（MP4，2 分 44 秒）](项目演示/Datawhale-demo.mp4) · [完整截图（ZIP，31 张）](项目演示/Datawhale-screenshots.zip)
 
 演示使用独立 Docker 数据卷，从空库启动。视频由浏览器实测的关键画面剪辑而成，配有中文字幕。深色画面整理了启动日志和接口返回结果。截图包按以下五个章节分组。
 
